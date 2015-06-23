@@ -1,6 +1,6 @@
 Welcome to the drug-adverse-event-browser wiki!
 
-# How to access the prototype
+# Prototype
 
 The prototype is deployed at Amazon Web Services (AWS). It is deployed in 3 different environments. Each environment represents a stage in the development life-cycle. There is also a Continuous Integration (CI) web tool that supports the life-cycle.
 
