@@ -6,3 +6,7 @@ The prototype is deployed here:
 * [Integration environment](http://GSA-ADS-2-elbWebEx-1XW3L9AR865WX-1190800821.us-east-1.elb.amazonaws.com/)
 
 Note: These URLs will changes
+
+Continuous Integration is deployed here:
+* [Jenkins](http://52.5.87.63/)
+
