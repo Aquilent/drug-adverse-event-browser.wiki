@@ -1,8 +1,8 @@
 Welcome to the drug-adverse-event-browser wiki!
 
 The prototype is deployed here:
-* [Production environment](http://gsa-ads-2-elbwebex-ud9f76si7swh-1791028663.us-east-1.elb.amazonaws.com/)
-* [Test environment](http://GSA-ADS-2-elbWebEx-P1POO0H3NP7T-1731658359.us-east-1.elb.amazonaws.com)
-* [Integration environment](http://GSA-ADS-2-elbWebEx-T8XLFJ3G4L2O-1293090456.us-east-1.elb.amazonaws.com/)
+* [Production environment](http://gsa-ads-2-elbwebex-78q3jg7hc5tw-392618258.us-east-1.elb.amazonaws.com/)
+* [Test environment](http://gsa-ads-2-elbwebex-1xgxl96uoikd2-875896220.us-east-1.elb.amazonaws.com/)
+* [Integration environment](http://GSA-ADS-2-elbWebEx-1XW3L9AR865WX-1190800821.us-east-1.elb.amazonaws.com/)
 
 Note: These URLs will changes
