@@ -48,7 +48,7 @@ Take the following steps to setup for running the drug-adverse-event-browser in 
     
     vagrant-up default
     ```
-8. Run the newly create script. This will bring up your virtual machine, and setup all the necessary software on that virtual machine, as well as the application.
+8. Run the newly created script. This will bring up your virtual machine, and setup all the necessary software on that virtual machine, as well as the application.
 
 9. Once the script finishes it will show the following (or similar) output:
 
