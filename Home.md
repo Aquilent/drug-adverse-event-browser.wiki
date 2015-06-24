@@ -13,4 +13,4 @@ _Note: These URLs will change (DO NOT BOOKMARK YET)_
 
 # Running the application on your local machine
 
-To run the application on your local machine, follow these directions (TBD link to new page).
+To run the application on your local machine, follow the [[directions to download and run the prototype on your local machine]|[Running the prototype locally]].
