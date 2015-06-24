@@ -10,3 +10,7 @@ The prototype is deployed at Amazon Web Services (AWS). It is deployed in 3 diff
 * [Continuous Integration](http://54.174.243.195/) - This shows the status of deployments to various environments.
 
 _Note: These URLs will change (DO NOT BOOKMARK YET)_
+
+# Running the application on your local machine
+
+To run the application on your local machine, follow these directions (TBD link to new page).
