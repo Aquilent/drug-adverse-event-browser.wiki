@@ -7,5 +7,4 @@ The prototype is deployed at Amazon Web Services (AWS). It is deployed in 3 diff
 * [Production environment](http://gsa-ads-2-elbwebex-8jb6jmg989jy-1215229994.us-east-1.elb.amazonaws.com/) - This is the live environment. Once a the changes deployed in the Test environment pass the test criteria, that version is released (deployed) to this environment.
 * [Continuous Integration](http://54.174.243.195/) - This shows the status of deployments to various environments.
 
-_Note: These URLs will change (DO NOT BOOKMARK YET)_
 
