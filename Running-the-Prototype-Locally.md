@@ -19,3 +19,34 @@ Take the following steps to setup for running the drug-adverse-event-browser in 
 2. Create a `bin` subdirectory in the Project Home directory, e.g. `C:\Project\DAEB\bin`
 3. Create a `branches` subdirectory in the Project Home directory, e.g. `C:\Project\DAEB\branches`
 4. Download the master branch from https://github.com/Aquilent/drug-adverse-event-browser by using clicking "Download ZIP" and saving the file locally.
+5. Extract the `drug-adverse-event-browser-master.zip` file to the newly created branches directory, e.g. `C:\Project\DAEB\branches\drug-adverse-event-browser-master`.
+6. Rename the branch directory from `drug-adverse-event-browser-master` to `master`
+7. Create a file `daeb.cmd` in the Project Home bin directory (e.g. `C:\Project\DAEB\bin\daeb.cmd`) with the following contents:
+```
+@echo off
+
+set PROJECT_HOME=/path/to/daeb/installation/directory
+REM e.g. set PROJECT_HOME=C:/Project/DAEB
+set PROJECT_NAME=DAEB
+
+set GIT_HOME=/path/to/git/installation/directory
+REM e.g. set GIT_HOME=C:/Program Files (x86)/git
+set VAGRANT_HOME=/path/to/vagrant/installation/directory
+REM e.g. set VAGRANT_HOME=C:/Programs Files (x86)/Vagrant
+
+set PATH=%PATH%;%GIT_HOME:/=\%\bin;;%VAGRANT_HOME:/=\%\bin
+
+set BRANCH_NAME=master
+set BRANCH_HOME=%PROJECT_HOME%/branches/%BRANCH_NAME%
+
+REM Uncomment the following line if you are using a Virtual workspace, such a AWS Workspaces
+REM set DEFAULT_VAGRANT_BOX=chef/centos-6.6-i386
+
+echo Change directory to %BRANCH_HOME%
+C:
+cd %BRANCH_HOME%/bin
+
+vagrant-up default
+```
+8. Run the newly create script. This will bring up your virtual machine, and setup all the necessary software on that virtual machine, as well as the application.
+9. Once the script completes running. When the script finishes it will show the following (or similar) output:
