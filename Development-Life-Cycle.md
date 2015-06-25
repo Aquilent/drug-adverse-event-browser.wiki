@@ -33,3 +33,5 @@
 10. Once all `User Stories` planned for the release in the current sprint are marked as `Verified`, a DevOps engineer `merges` all of the changed associated with `Verified` stories from the `test` branch into the `master` branch.
 
 11. The `DevOps engineer` now triggers the `"Deploy to Production"` job in Jenkins. This `pulls` the code from the GitHub `master branch` and deploys the changes to the hosted `Production environment`.
+
+12. The associated `User Stories` are marked `Closed`
