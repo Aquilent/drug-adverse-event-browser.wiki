@@ -44,3 +44,24 @@ Both types of tests can be run locally by Testers and Developers. The Test are a
 
 
 # PHP Unit Tests
+
+## Running PHP Unit Tests Locally
+
+1. Create an environment in which PHPUnit can be run
+    
+     1.1. Install [PHP](http://php.net/manual/en/install.windows.php) and [Composer](https://getcomposer.org/download/) (includes PHPUnit), locally on your development system.
+
+     1.2. [Deploy the system locally in a Virtual Box virtual machine using Vagrant](https://github.com/Aquilent/drug-adverse-event-browser/wiki/Running-the-Prototype-Locally). The following assumes you are using this option.
+
+2. Use vagrant ssh to log into the virtual machine.
+
+3. Run `sudo /var/www/gsa-ads/vendor/phpunit/phpunit/phpunit/ --bootstrap /var/www/gsa-ads/vendor/autoload.php /var/www/gsa-ads/tests/`
+
+4. Review your test results
+
+## How PHP Unit Tests are run as Part of Continuous Integration
+
+For each environment (Integration, Test, Production) there is a "Deploy to <environment>" Jenkins Jobs that will:
+
+1. Run a script that (1) Create a local git-clone on the Jenkins system; (2) Run the commands as shown above (in the "Running PHP Unit Tests Locally" section) against the local git-clone on the Jenkins system. It will add a command-line option to generate a JUnit XML report to be stored in a location accessible by Jenkins.
+2. As a post-execution-action the Jenkins job will interpret the test output.
