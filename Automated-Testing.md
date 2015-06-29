@@ -26,7 +26,7 @@ Both types of tests can be run locally by Testers and Developers. The Test are a
 11. Execute the test cases in the Selenium plug-in via `Actions > Play the current test case`
 12. Selenium will open a new Firefox window run through the various steps in the test case 
 
-## How to Get Selenium Tests to Run as Part of Continuous Integration
+## How to Selenium Tests are Run as Part of Continuous Integration
 
 1. Using the Selenium plugin, export each test case to as a "Python 2 / Unit Test / Web Driver" file as store the file in the `src/test/selenium/test-scripts` directory in a local git clone of the integration branch.
 2. Commit the changes locally and then push them to the integration branch
@@ -59,7 +59,7 @@ Both types of tests can be run locally by Testers and Developers. The Test are a
 
 4. Review your test results
 
-## How PHP Unit Tests are run as Part of Continuous Integration
+## How PHP Unit Tests are Run as Part of Continuous Integration
 
 For each environment (Integration, Test, Production) there is a "Deploy to _environment_" [Jenkins](http://54.174.243.195/) Jobs that will:
 
