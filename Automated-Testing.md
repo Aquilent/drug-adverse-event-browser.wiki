@@ -30,7 +30,7 @@ Both types of tests can be run locally by Testers and Developers. The Test are a
 
 1. Using the Selenium plugin, export each test case to as a "Python 2 / Unit Test / Web Driver" file as store the file in the `src/test/selenium/test-scripts` directory in a local git clone of the integration branch.
 2. Commit the changes locally and then push them to the integration branch
-3. The next time the "Run Selenium Tests at Integration" Jenkins job is run, all tests are automatically executed:
+3. The next time the "Run Selenium Tests at Integration" [Jenkins](http://54.174.243.195/) job is run, all tests are automatically executed:
 
     3.1. The Jenkins jobs calls a script that creates a local git clone of the integration branch
 
@@ -61,7 +61,12 @@ Both types of tests can be run locally by Testers and Developers. The Test are a
 
 ## How PHP Unit Tests are run as Part of Continuous Integration
 
-For each environment (Integration, Test, Production) there is a "Deploy to <environment>" Jenkins Jobs that will:
+For each environment (Integration, Test, Production) there is a "Deploy to <environment>" [Jenkins](http://54.174.243.195/) Jobs that will:
 
-1. Run a script that (1) Create a local git-clone on the Jenkins system; (2) Run the commands as shown above (in the "Running PHP Unit Tests Locally" section) against the local git-clone on the Jenkins system. It will add a command-line option to generate a JUnit XML report to be stored in a location accessible by Jenkins.
-2. As a post-execution-action the Jenkins job will interpret the test output.
+1. Run a script that:
+
+  1.1 Creates a local git-clone on the Jenkins system
+
+  1.2. Runs the commands as shown above (in the "Running PHP Unit Tests Locally" section) against the local git-clone on the Jenkins system. It will add a command-line option to generate a JUnit XML report to be stored in a location accessible by Jenkins.
+
+2. As a post-execution-action the Jenkins job will interpret the test output to show results in the Jenkins application.
