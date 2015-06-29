@@ -61,7 +61,7 @@ Both types of tests can be run locally by Testers and Developers. The Test are a
 
 ## How PHP Unit Tests are run as Part of Continuous Integration
 
-For each environment (Integration, Test, Production) there is a "Deploy to <environment>" [Jenkins](http://54.174.243.195/) Jobs that will:
+For each environment (Integration, Test, Production) there is a "Deploy to _environment_" [Jenkins](http://54.174.243.195/) Jobs that will:
 
 1. Run a script that:
 
