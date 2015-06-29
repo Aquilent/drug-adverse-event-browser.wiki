@@ -65,8 +65,10 @@ For each environment (Integration, Test, Production) there is a "Deploy to _envi
 
 1. Run a script that:
 
-  1.1 Creates a local git-clone on the Jenkins system
+  1.1. Creates a local git-clone of the environment's branch (integration : integration, test: test, production: master) on the Jenkins system
 
   1.2. Runs the commands as shown above (in the "Running PHP Unit Tests Locally" section) against the local git-clone on the Jenkins system. It will add a command-line option to generate a JUnit XML report to be stored in a location accessible by Jenkins.
+
+  1.3. If all tests pass, the script will deploy the code to the server of the environment. If any of the tests fail, no code will be deployed.
 
 2. As a post-execution-action the Jenkins job will interpret the test output to show results in the Jenkins application.
