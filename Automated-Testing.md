@@ -3,7 +3,7 @@
 Automated testing occurs in two ways:
 
 1. **Integration Tests** - These are [Selenium](http://www.seleniumhq.org/) tests that run tests against the deployed application. These are tester oriented test cases.
-2. **Unit Tests** - These are [PHPUnIt](https://phpunit.de/) tests the application's PHP code at the code level. These are programmer-oriented test cases.
+2. **Unit Tests** - These are [PHPUnit](https://phpunit.de/) tests the application's PHP code at the code level. These are programmer-oriented test cases.
 
 Both types of tests can be run locally by Testers and Developers. The Test are also be run in a headless (without an actual browser) fashion on the Continuous Integration server in the Jenkins application. The PHP unit Test are run as part of the deployment process, while Selenium tests must be manually triggered.
 
