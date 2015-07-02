@@ -1,3 +1,5 @@
+_This page is obsolete, and has been moved to the [doc](https://github.com/Aquilent/drug-adverse-event-browser/tree/integration/doc/05_Development) folder of the repository.  To be removed once it is promoted to the master branch_
+
 # Introduction
 This page describes how to download and run the drug-adverse-event-browser on your local machine using Vagrant and Oracle VirtualBox
 
