@@ -1,3 +1,5 @@
+_This page is obsolete, and has been moved to the [doc](https://github.com/Aquilent/drug-adverse-event-browser/tree/integration/doc/05_Development) folder of the repository.  To be removed once it is promoted to the master branch_
+
 # Prototype Environments
 
 The prototype is deployed at Amazon Web Services (AWS). It is deployed in 3 different environments. Each environment represents a stage in the development life-cycle. There is also a Continuous Integration (CI) web tool that supports the life-cycle.
