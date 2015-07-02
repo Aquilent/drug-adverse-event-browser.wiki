@@ -1,3 +1,4 @@
+_This page is obsolete, and has been moved to the [doc](https://github.com/Aquilent/drug-adverse-event-browser/tree/integration/doc/05_Development) folder of the repository.  To be removed once it is promoted to the master branch_
 
 1. A User Story or Defect is assigned to a Developer.
 
