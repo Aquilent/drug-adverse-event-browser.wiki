@@ -5,4 +5,4 @@ Welcome to the drug-adverse-event-browser wiki!
 * [[Prototype Environments (Obsolete)]]
 * [[Running the prototype on your local machine (Obsolete)|Running the Prototype Locally (Obsolete)]]
 * [[Sprint-Development-Release-Life-Cycle (Obsolete)|Sprint Development Release Life-Cycle (Obsolete)]]
-* [[Automated Testing|Automated Testing (Obsolete)]]
+* [[Automated Testing (Obsolete)|Automated Testing (Obsolete)]]
